@@ -50,3 +50,21 @@ js引用类型`Object`声明后，是会在堆内存里新建一个内存来存�
 `console.log(2 in obj) // false`
 
 `console.log('a' in obj) // true --- 变量为对象属性`
+
+# 函数形参传值问题
+
+假如有两个函数 ：
+
+`const add = (num) => { return num + 1 }`
+
+`const fn = (arg) => {console.log(arg)}`
+
+请问以下函数传值有什么区别？
+
+`fn(add)` 和 `fn(add(1))`
+
+答案：
+
+`fn(add)` // '(num) => {return num + 1}' ==> 传的是函数对象，相当于直接使用函数对象
+
+`fn(add(1))` // '2' ==> 传的值是调用函数，相当于使用函数的返回值
