@@ -1,4 +1,4 @@
-1. ### 关于css给html，body添加 {height: 100%}的问题
+# 关于css给html，body添加 {height: 100%}的问题
 
 浏览器会自动给html和body分配最大的宽度，但是不会自动分配高度，高度会由子元素给撑起来。
 
@@ -19,10 +19,34 @@ let / const : 具有作用域，不能跨函数。
 函数表达式是不会提升。 `const fn = () => {}`
 
 
-# js 基础
+# js 变量声明
 
 js基本数据类型`null/undefined/Number/Boolean/String`等声明后，是保存在栈内存里，是相互独立的。
-
+![基本数据类型声明](https://raw.githubusercontent.com/Irving0601/remark/master/images/%E5%8F%98%E9%87%8F%E7%9A%84%E5%A3%B0%E6%98%8E%E6%83%85%E5%86%B5-1.png)
 
 js引用类型`Object`声明后，是会在堆内存里新建一个内存来存放相应的属性值。
+![对象声明](https://raw.githubusercontent.com/Irving0601/remark/master/images/%E5%8F%98%E9%87%8F%E7%9A%84%E5%A3%B0%E6%98%8E%E6%83%85%E5%86%B5-2.png)
 
+# js 判断对象是否是数组/对象的元素/属性
+
+格式： (变量 in 对象)
+
+当‘对象’是数组时：“变量”指的是数组的“索引”；
+
+当‘对象’为对象是，“变量”指的是对象的“属性”。
+
+`let arrs = ['a', 'b', 'c']`
+
+`console.log('b' in arrs) // false`
+
+`console.log(2 in arrs) // true --- 变量为数组索引`
+
+`let obj = {
+   a: 'one',
+   b: 'two',
+   c: 'three'
+}`
+
+`console.log(2 in obj) // false`
+
+`console.log('a' in obj) // true --- 变量为对象属性`
