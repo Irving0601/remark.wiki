@@ -89,3 +89,25 @@ js引用类型`Object`声明后，是会在堆内存里新建一个内存来存�
 `fn(add)` // '(num) => {return num + 1}' ==> 传的是函数对象，相当于直接使用函数对象
 
 `fn(add(1))` // '2' ==> 传的值是调用函数，相当于使用函数的返回值
+
+# Vue - new Vue 实例化里的方法
+
+`var vm = new Vue ({
+  el: "#app",
+  
+  data: {},
+  methods: {},
+  filters: {},
+  directives: {},
+
+  //钩子函数
+  beforeCreate() {},
+  created() {},
+  beforeMount() {},
+  mounted() {},
+  beforeUpdate() {},
+  updated() {},
+  beforeDestroy() {},
+  destroyed() {}
+
+})`
